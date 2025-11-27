@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "735494912703",
+    "firebase_url": "https://parknow-1a4a5-default-rtdb.firebaseio.com",
+    "project_id": "parknow-1a4a5",
+    "storage_bucket": "parknow-1a4a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735494912703:android:ab9cd1940e70dbdb40a40a",
+        "android_client_info": {
+          "package_name": "com.example.park_now"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBedJS7xjyxo3FaZzVGRUhQGt47KaeUtZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735494912703:android:96c56a45a525e2d640a40a",
+        "android_client_info": {
+          "package_name": "com.galanosmarios.parknow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBedJS7xjyxo3FaZzVGRUhQGt47KaeUtZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
